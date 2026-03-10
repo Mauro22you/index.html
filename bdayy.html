@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sean!</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #1a002b;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #6a0dad, #9b4dff);
+            color: white;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #d9b3ff;
+        }
+
+        .section {
+            padding: 50px 20px;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 10px;
+            border: 3px solid #9b4dff;
+        }
+
+        .music {
+            margin-top: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+        }
+
+        #countdown {
+            font-size: 2rem;
+            margin-top: 20px;
+            color: #e6ccff;
+        }
+
+        footer {
+            padding: 20px;
+            background: #0d0017;
+            color: #b580ff;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Happy 23rd Birthday, Sean! 🎉</h1>
+    <h2>Born on March 11 — Today we celebrate you.</h2>
+
+    <div id="countdown">Loading countdown...</div>
+</header>
+
+<div class="section">
+    <h2>Hey Sean happy womb escape🫶🏽🫶🏽 😄💜</h2>
+    <div class="card">
+        <p>Sean Saint Chancer — the man, the myth, the legend…  
+        turning 23 and still somehow looking like he’s 18 with a fake ID.  
+        You’re one of the realest people out here, and life hits different with you around.  
+        Keep being you — funny, chaotic, loyal, and always ready with the perfect   
+        Happy birthday, bro. May this year be filled with love and happiness.</p>
+    </div>
+</div>
+
+
+
+
+
+    
+    </iframe>
+</div>
+
+<div class="section">
+    <h2>🥳🥳</h2>
+    <div class="card">
+        <p>Sometimes, words feel too small to hold the weight of how much your existence has meant to me. You are a quiet reminder that the most powerful form of love is the kind that stays, steady, kind and relentlessly good. I watch you navigate the world with a character that feels like a rare gift and I am endlessly moved by who you are. I hope today feels like an embrace a reflection of every ounce of kindness you have ever poured into me and everyone else. Thank you for being the person you are and for making the world a profoundly safer and  warmer place just by being in it.>
+    </div>
+</div>
+
+<footer>
+    Made with 💜 for Sean’s 23rd Birthday
+</footer>
+
+<script>
+    function updateCountdown() {
+        const now = new Date();
+        const year = now.getFullYear();
+        let birthday = new Date(`${year}-03-11T00:00:00`);
+
+        if (now > birthday) {
+            birthday = new Date(`${year + 1}-03-11T00:00:00`);
+        }
+
+        const diff = birthday - now;
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        document.getElementById("countdown").innerHTML =
+            `${days}d ${hours}h ${minutes}m ${seconds}s until Sean turns 23 🎉`;
+    }
+
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+</script>
+
+</body>
+</html>
+
